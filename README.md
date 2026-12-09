@@ -4,6 +4,8 @@
 
 版面是每日早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。
 
+12/09 早報（臺北時間）取材自 12 月 8 日的 GenomeWeb Daily News 與 Sequencing，頁面標成 GenomeWeb 12/8 頭條。九則去掉 Illumina 的 ASHG 與 Invivoscribe 的 PrepQuant 白皮書這兩則贊助後，全部新增專欄 167–175。Caris 的 100 萬人研究與第 143 篇的集體訴訟不是同一件事，另開第 168 篇，只在文內連到舊篇。Waters 公開卡片的標題寫 501(k)，公司稿與 K260213 是 510(k)。GenomeWeb 付費全文未讀。
+
 12/07 早報（臺北時間）取材自 12 月 4 日的 GenomeWeb Sequencing、Infectious Disease 與 Research & Tools。九則標題去掉廣告後，DNAnexus 的 precisionFDA 合約與第 157 篇同一則：12 月 3 日之後重查 USAspending，義務款仍是 2,171,389.20 美元，沒有新任務單，只在早報連到舊篇。Quantum-Si 的 Absea 蛋白與 11 月 18 日的 20 種胺基酸寫進第 70 篇，標【12/07 更新】。其餘七則新增專欄 160–166。Cmbio 只用公開新聞稿。GenomeWeb 付費全文未讀。
 
 12/03 早報（臺北時間）取材自 12 月 2 日的 GenomeWeb Daily News。六則標題去掉 AACR 橫幅廣告後，新增專欄 155–159 共 5 篇。陰影方塊「Biomarker Testing in Pancreatic Cancer Remains Important」當贊助內容，不另開一篇：歐盟 11 月 16 日的上市許可與「適應症沒有把 RAS 檢測寫成處方門檻」補進第 60 篇。GenomeWeb 付費全文未讀，這次也沒有搜到這六則的公開網址。
@@ -46,7 +48,7 @@
 
 標籤詞彙：定序平台、液態切片、伴隨診斷、族群基因體、併購募資、法規、AMP2026、ASHG2026、財報、感染症、腫瘤檢測、罕病診斷、基因編輯、蛋白體、人事、AI、藥物基因體、產前。
 
-更新於 2026-12-07。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+更新於 2026-12-09。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
 
 線上閱讀：<https://apimetheus13.github.io/base-and-token/>
 
