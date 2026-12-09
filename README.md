@@ -8,6 +8,8 @@
 
 12/09 另增第 176 篇，不是 GenomeWeb 頭條。12 月 12 日下午，台灣羅氏醫療診斷在台北六福萬怡酒店辦 Roche Sequencing User Group Meeting。三場是臺大醫院的 WES 自動化、KAPA 新品，以及 AXELIOS 1 與 SBX。規格與數字除特別註明外為原廠數據。獨立分享頁是 `columns/176-roche-ugm-axelios-taipei.html`。同日上午的 Ultima BioAI 仍是第 146 篇，兩篇互相連結。
 
+12/09 在第 146 篇新增「技術補充」，補上規格、優劣勢、買家在意的點，以及和其他定序平台的並排比較。規格與價格除標明外為原廠宣稱。獨立頁與總覽頁的這一篇一起改，儲存庫日期維持 2026-12-09。
+
 12/07 早報（臺北時間）取材自 12 月 4 日的 GenomeWeb Sequencing、Infectious Disease 與 Research & Tools。九則標題去掉廣告後，DNAnexus 的 precisionFDA 合約與第 157 篇同一則：12 月 3 日之後重查 USAspending，義務款仍是 2,171,389.20 美元，沒有新任務單，只在早報連到舊篇。Quantum-Si 的 Absea 蛋白與 11 月 18 日的 20 種胺基酸寫進第 70 篇，標【12/07 更新】。其餘七則新增專欄 160–166。Cmbio 只用公開新聞稿。GenomeWeb 付費全文未讀。
 
 12/03 早報（臺北時間）取材自 12 月 2 日的 GenomeWeb Daily News。六則標題去掉 AACR 橫幅廣告後，新增專欄 155–159 共 5 篇。陰影方塊「Biomarker Testing in Pancreatic Cancer Remains Important」當贊助內容，不另開一篇：歐盟 11 月 16 日的上市許可與「適應症沒有把 RAS 檢測寫成處方門檻」補進第 60 篇。GenomeWeb 付費全文未讀，這次也沒有搜到這六則的公開網址。
