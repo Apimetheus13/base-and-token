@@ -4,6 +4,8 @@
 
 版面是每日早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。
 
+12/10 早報（臺北時間）取材自 12 月 9 日的 GenomeWeb Research & Tools。三則頭條都新增專欄 177–179。Element 裁員不是第 19 篇的 AVITI Dx 與 VITARI：公開資料是這則不公布人數的調整，所以另開一篇，沒有改第 19 篇。Pixelgen 與 DESTINY-Breast11 的 ctDNA 分析站上沒有舊篇。GenomeWeb 付費全文未讀。
+
 12/09 早報（臺北時間）取材自 12 月 8 日的 GenomeWeb Daily News 與 Sequencing，頁面標成 GenomeWeb 12/8 頭條。九則去掉 Illumina 的 ASHG 與 Invivoscribe 的 PrepQuant 白皮書這兩則贊助後，全部新增專欄 167–175。Caris 的 100 萬人研究與第 143 篇的集體訴訟不是同一件事，另開第 168 篇，只在文內連到舊篇。Waters 公開卡片的標題寫 501(k)，公司稿與 K260213 是 510(k)。GenomeWeb 付費全文未讀。
 
 12/09 另增第 176 篇，不是 GenomeWeb 頭條。12 月 12 日下午，台灣羅氏醫療診斷在台北六福萬怡酒店辦 Roche Sequencing User Group Meeting。三場是臺大醫院的 WES 自動化、KAPA 新品，以及 AXELIOS 1 與 SBX。規格與數字除特別註明外為原廠數據。獨立分享頁是 `columns/176-roche-ugm-axelios-taipei.html`。同日上午的 Ultima BioAI 仍是第 146 篇，兩篇互相連結。
@@ -52,7 +54,7 @@
 
 標籤詞彙：定序平台、液態切片、伴隨診斷、族群基因體、併購募資、法規、AMP2026、ASHG2026、財報、感染症、腫瘤檢測、罕病診斷、基因編輯、蛋白體、人事、AI、藥物基因體、產前。
 
-更新於 2026-12-09。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+更新於 2026-12-10。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
 
 線上閱讀：<https://apimetheus13.github.io/base-and-token/>
 
