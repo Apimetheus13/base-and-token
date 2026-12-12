@@ -4,6 +4,8 @@
 
 版面是每日早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。
 
+12/12 新增第 181 篇，不是 GenomeWeb 頭條。12 月 12 日下午羅氏在臺北辦的 2026 Roche Sequencing User Group Meeting 會後報導（臺大醫院 WES 自動化、KAPA Total Prep 與 EpiVault、AXELIOS 1 與 SBX），依現場投影片照片與演講逐字稿整理，嵌入 15 張照片（`assets/c181/`，橫幅寬 1400px、直幅寬 1100px，已去除 EXIF），文末有與第 180 篇的「12/12 臺北雙會並讀」。獨立分享頁是 `columns/181-roche-ugm-axelios-taipei-report.html`。第 176 篇加註【12/12 更新】連到這篇，第 180 篇文末的 Roche 場說明也改連到這篇。
+
 12/12 新增第 180 篇，不是 GenomeWeb 頭條。12 月 12 日上午 Ultima 與精創生技在臺北寒舍喜來登合辦的 BioAI and Genomics Symposium 會後報導，依現場投影片照片與演講逐字稿整理，嵌入 12 張照片（`assets/c180/`，寬 1400px、已去除 EXIF）。投影片上的數字標「投影片」，只在逐字稿出現的標「講者口述」。獨立分享頁是 `columns/180-bioai-taipei-meeting-report.html`。第 146 篇加註【12/12 更新】連到這篇。
 
 12/10 早報（臺北時間）取材自 12 月 9 日的 GenomeWeb Research & Tools。三則頭條都新增專欄 177–179。Element 裁員不是第 19 篇的 AVITI Dx 與 VITARI：公開資料是這則不公布人數的調整，所以另開一篇，沒有改第 19 篇。Pixelgen 與 DESTINY-Breast11 的 ctDNA 分析站上沒有舊篇。GenomeWeb 付費全文未讀。
