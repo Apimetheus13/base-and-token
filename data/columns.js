@@ -22,6 +22,18 @@ window.COLUMN_DATA = {
   ],
   "days": [
     {
+      "date": "12/12",
+      "weekday": "週六",
+      "groups": [
+        {
+          "name": "會議報導",
+          "ids": [
+            "c180"
+          ]
+        }
+      ]
+    },
+    {
       "date": "12/10",
       "weekday": "週四",
       "groups": [
@@ -587,6 +599,12 @@ window.COLUMN_DATA = {
     }
   ],
   "tags": {
+    "c180": [
+      "定序平台",
+      "族群基因體",
+      "液態切片",
+      "藥物基因體"
+    ],
     "c01": [
       "定序平台",
       "AI",
