@@ -4,6 +4,8 @@
 
 版面是每日早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。
 
+12/13 早報（臺北時間）取材自 12 月 11 日的 GenomeWeb Infectious Disease、Daily News、Sequencing 與 Research & Tools。13 則去重後新增專欄 182–191。Waters 兒童培養瓶沿用第 174 篇，Pixelgen 沿用第 178 篇：FDA 510(k) 資料庫仍沒有新的 K 號，Pixelgen 新聞室仍停在 12 月 1 日。Element 裁員沿用第 177 篇並標【12/13 更新】：Ion Genomics 12 月 9 日寫公司稱不到 4.5%，這次下載的 WARN 工作簿收到 12 月 10 日仍沒有 Element。1+ Million Genomes 的兩個新計畫名稱未查證。GenomeWeb 付費全文未讀。
+
 12/12 新增第 181 篇，不是 GenomeWeb 頭條。12 月 12 日下午羅氏在臺北辦的 2026 Roche Sequencing User Group Meeting 會後報導（臺大醫院 WES 自動化、KAPA Total Prep 與 EpiVault、AXELIOS 1 與 SBX），依現場投影片照片與演講逐字稿整理，嵌入 15 張照片（`assets/c181/`，橫幅寬 1400px、直幅寬 1100px，已去除 EXIF），文末有與第 180 篇的「12/12 臺北雙會並讀」。獨立分享頁是 `columns/181-roche-ugm-axelios-taipei-report.html`。第 176 篇加註【12/12 更新】連到這篇，第 180 篇文末的 Roche 場說明也改連到這篇。
 
 12/12 新增第 180 篇，不是 GenomeWeb 頭條。12 月 12 日上午 Ultima 與精創生技在臺北寒舍喜來登合辦的 BioAI and Genomics Symposium 會後報導，依現場投影片照片與演講逐字稿整理，嵌入 12 張照片（`assets/c180/`，寬 1400px、已去除 EXIF）。投影片上的數字標「投影片」，只在逐字稿出現的標「講者口述」。獨立分享頁是 `columns/180-bioai-taipei-meeting-report.html`。第 146 篇加註【12/12 更新】連到這篇。
@@ -58,7 +60,7 @@
 
 標籤詞彙：定序平台、液態切片、伴隨診斷、族群基因體、併購募資、法規、AMP2026、ASHG2026、財報、感染症、腫瘤檢測、罕病診斷、基因編輯、蛋白體、人事、AI、藥物基因體、產前。
 
-更新於 2026-12-12。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+更新於 2026-12-13。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
 
 線上閱讀：<https://apimetheus13.github.io/base-and-token/>
 
