@@ -4,6 +4,8 @@
 
 版面是每日早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。
 
+12/15 早報（臺北時間）另收第 199 篇，不是 GenomeWeb。題材是 12 月 13 日晚間 ABC-KY（6598）代子公司公告與 HealthTrackRx 的供貨合約。重訊寫租賃與試劑、期間到 2030 年 12 月 11 日，沒有台數與金額。經濟日報的「前五大」「營收數億美元」「第一年至少十台」沒有對上重訊、實驗室財報或官網營收，文內標未查證。本站沒有舊的瑞磁專欄可改，第 34、107、194 篇只在文內對照別家呼吸道許可。
+
 12/15 早報（臺北時間）取材自 12 月 14 日的 GenomeWeb Molecular Diagnostics Bulletin。10 則去重、跳過置頂廣告後，新增專欄 192–198 共 7 篇。Signatera 的 KLEOS 沿用第 189 篇：聯盟稿、GCAR 頁與 ClinicalTrials.gov 仍沒有 KLEOS 的 NCT。SERENA-6 沿用第 183 篇並標【12/15 更新】：大會 PS7-11 摘要表的生活品質風險比是 0.23，OncLive 仍是 0.26。ArteraAI 沿用第 191 篇，12 月 8 日稿與 RF3-6 沒有新的百分比。第 74 篇補上 BIOFIRE GI1.1 的 K262172。個人化全基因體 MRD 與腫瘤知情 panel 的對照寫在第 198 篇。GenomeWeb 付費全文未讀。11 月 FDA 清單來自 openFDA，不是電子報內文。
 
 12/13 早報（臺北時間）取材自 12 月 11 日的 GenomeWeb Infectious Disease、Daily News、Sequencing 與 Research & Tools。13 則去重後新增專欄 182–191。Waters 兒童培養瓶沿用第 174 篇，Pixelgen 沿用第 178 篇：FDA 510(k) 資料庫仍沒有新的 K 號，Pixelgen 新聞室仍停在 12 月 1 日。Element 裁員沿用第 177 篇並標【12/13 更新】：Ion Genomics 12 月 9 日寫公司稱不到 4.5%，這次下載的 WARN 工作簿收到 12 月 10 日仍沒有 Element。1+ Million Genomes 的兩個新計畫名稱未查證。GenomeWeb 付費全文未讀。

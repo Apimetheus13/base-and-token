@@ -26,6 +26,12 @@ window.COLUMN_DATA = {
       "weekday": "週二",
       "groups": [
         {
+          "name": "公司公告",
+          "ids": [
+            "c199"
+          ]
+        },
+        {
           "name": "血液腫瘤",
           "ids": [
             "c192",
@@ -685,6 +691,10 @@ window.COLUMN_DATA = {
     }
   ],
   "tags": {
+    "c199": [
+      "感染症",
+      "法規"
+    ],
     "c198": [
       "液態切片",
       "腫瘤檢測",
