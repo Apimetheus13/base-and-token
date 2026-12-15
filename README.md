@@ -4,6 +4,8 @@
 
 版面是每日早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。
 
+12/15 早報（臺北時間）取材自 12 月 14 日的 GenomeWeb Molecular Diagnostics Bulletin。10 則去重、跳過置頂廣告後，新增專欄 192–198 共 7 篇。Signatera 的 KLEOS 沿用第 189 篇：聯盟稿、GCAR 頁與 ClinicalTrials.gov 仍沒有 KLEOS 的 NCT。SERENA-6 沿用第 183 篇並標【12/15 更新】：大會 PS7-11 摘要表的生活品質風險比是 0.23，OncLive 仍是 0.26。ArteraAI 沿用第 191 篇，12 月 8 日稿與 RF3-6 沒有新的百分比。第 74 篇補上 BIOFIRE GI1.1 的 K262172。個人化全基因體 MRD 與腫瘤知情 panel 的對照寫在第 198 篇。GenomeWeb 付費全文未讀。11 月 FDA 清單來自 openFDA，不是電子報內文。
+
 12/13 早報（臺北時間）取材自 12 月 11 日的 GenomeWeb Infectious Disease、Daily News、Sequencing 與 Research & Tools。13 則去重後新增專欄 182–191。Waters 兒童培養瓶沿用第 174 篇，Pixelgen 沿用第 178 篇：FDA 510(k) 資料庫仍沒有新的 K 號，Pixelgen 新聞室仍停在 12 月 1 日。Element 裁員沿用第 177 篇並標【12/13 更新】：Ion Genomics 12 月 9 日寫公司稱不到 4.5%，這次下載的 WARN 工作簿收到 12 月 10 日仍沒有 Element。1+ Million Genomes 的兩個新計畫名稱未查證。GenomeWeb 付費全文未讀。
 
 12/12 新增第 181 篇，不是 GenomeWeb 頭條。12 月 12 日下午羅氏在臺北辦的 2026 Roche Sequencing User Group Meeting 會後報導（臺大醫院 WES 自動化、KAPA Total Prep 與 EpiVault、AXELIOS 1 與 SBX），依現場投影片照片與演講逐字稿整理，嵌入 15 張照片（`assets/c181/`，橫幅寬 1400px、直幅寬 1100px，已去除 EXIF），文末有與第 180 篇的「12/12 臺北雙會並讀」。獨立分享頁是 `columns/181-roche-ugm-axelios-taipei-report.html`。第 176 篇加註【12/12 更新】連到這篇，第 180 篇文末的 Roche 場說明也改連到這篇。
@@ -60,7 +62,7 @@
 
 標籤詞彙：定序平台、液態切片、伴隨診斷、族群基因體、併購募資、法規、AMP2026、ASHG2026、財報、感染症、腫瘤檢測、罕病診斷、基因編輯、蛋白體、人事、AI、藥物基因體、產前。
 
-更新於 2026-12-13。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+更新於 2026-12-15。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
 
 線上閱讀：<https://apimetheus13.github.io/base-and-token/>
 
