@@ -2,7 +2,7 @@
 
 個人的生技 × AI 產業觀察。鹼基是實驗數據，詞元是建在上面的模型。本站記產業怎麼把兩者接起來，語氣停在看得到的文件與數字上。
 
-版面是每日早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。
+版面有兩個主分頁，共用頁首的 Base & Token 品牌。「早報（Base）」是 `index.html`，每日生技早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。「AI 專區（Token）」是 `token.html`，跟這份生技早報分開，資料在 `data/token.js`。2026-12-18 專區開張時還沒有已發布的文章。
 
 12/18 早報（臺北時間）取材自 12 月 17 日的 GenomeWeb Research & Tools 四則頭條，另收同日 Endpoints News 的 Claude Conjectures。五則都沒有可改的舊專欄，新增 207–211。Myriad 第 64 篇是產前業務出售與第三季財報，與結腸癌第三期 LIBRA 不同，另開第 209 篇並在文內交叉引用。日本 UMIN000062786 的目標人數是 1,053、狀態仍為開始前，與公司稿的全球超過 1,700 人分別保留。Novogene 的 1260H 除名見第 207 篇，公報保留再列入的可能。GenomeWeb 付費全文未讀。Endpoints 內文未讀。
 
@@ -68,8 +68,25 @@
 
 標籤詞彙：定序平台、液態切片、伴隨診斷、族群基因體、併購募資、法規、AMP2026、ASHG2026、財報、感染症、腫瘤檢測、罕病診斷、基因編輯、蛋白體、人事、AI、藥物基因體、產前。
 
-更新於 2026-12-18。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+### AI 專區（Token）
 
-線上閱讀：<https://apimetheus13.github.io/base-and-token/>
+`token.html` 與早報並列，不混入 GenomeWeb 生技早報，也不沿用早報專欄的 `c` 編號。頁首兩個主分頁是「早報（Base）」與「AI 專區（Token）」，活動專欄頁的頁首也有同一列。目前 `data/token.js` 的 `items` 是空陣列。不要為了填版面寫尚未發布的稿。
+
+兩種 `type`：
+
+- `briefing`：定期 AI 早報。依 `date`（`YYYY-MM-DD`）分成一天一組，新的日期在上面。
+- `article`：深度專欄／文章精選，例如模型、Agent、虛擬細胞、BioAI 工具與論文。依日期新到舊。
+
+新增一篇時只改 `data/token.js`：
+
+1. 在 `items` 末尾加一筆。`id` 用下一個 `T01`、`T02`。`tags` 2–4 個，只能用該檔 `vocabulary` 裡的詞：基礎模型、AI Agent、虛擬細胞、BioAI、開源工具、研究論文、產業動態、算力與基礎設施。
+2. 長文另開 `columns/token/` 底下的頁面，把相對網址寫進 `href`。那一頁沿用站上的頁首，並引入 `site-nav.js`（`data-zone="token"`）。短文可不建新頁，把純文字段落放在 `paragraphs`。
+3. 篩選寫在網址上：`token.html?type=briefing`、`?type=article`、`?tag=基礎模型`、`?q=關鍵字`。空陣列時這些篩選仍然可用，只是不會出現文章。
+
+檔案裡有一段註解掉的範例。要發布時照那個形狀寫進 `items`，不要只拿掉註解就把範例標題當成新聞。
+
+早報內容、主分頁與 AI 專區的空版面都更新於 2026-12-18。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+
+線上閱讀：<https://apimetheus13.github.io/base-and-token/> · AI 專區：<https://apimetheus13.github.io/base-and-token/token.html>
 
 本站是靜態網頁，由 GitHub Pages 從儲存庫根目錄的 `index.html` 發布。
