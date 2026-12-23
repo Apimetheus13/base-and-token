@@ -1,4 +1,4 @@
-/* AI 專區列表、搜尋與篩選。文章只來自 data/token.js 的 items。 */
+/* Token 列表、搜尋與篩選。文章只來自 data/token.js 的 items。 */
 (function () {
   var data = window.TOKEN_DATA || { vocabulary: [], items: [] };
   var app = document.getElementById("token-app");
@@ -15,7 +15,7 @@
   var label = document.createElement("label");
   label.className = "sr";
   label.setAttribute("for", "token-q");
-  label.textContent = "搜尋 AI 專區";
+  label.textContent = "搜尋 Token";
   var input = document.createElement("input");
   input.id = "token-q";
   input.type = "search";

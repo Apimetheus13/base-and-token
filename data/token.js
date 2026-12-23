@@ -1,4 +1,4 @@
-/* AI 專區（Token）。與早報（Base）的 data/columns.js 完全分開。
+/* Token。與 Base 早報的 data/columns.js 完全分開。
    不要把 GenomeWeb 生技早報寫進這個檔，也不要為了填版面放入尚未發布的稿。
 
    編號用 T01、T02…，依序遞增。不要用早報的 c1、c206 這類 id。
