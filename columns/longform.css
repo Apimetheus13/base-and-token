@@ -1,0 +1,732 @@
+/* Base & Token 獨立深度專欄長文樣式。
+   只在引入本檔的專欄頁生效，不影響 index.html 與 token.html。 */
+
+:root {
+  --lf-ink: #14213d;
+  --lf-text: #222;
+  --lf-muted: #555;
+  --lf-gold: #fca311;
+  --lf-gold-deep: #c46f00;
+  --lf-link: #1d4e89;
+  --lf-paper: #f5f2ec;
+  --lf-card: #fff;
+  --lf-line: #e6dcc8;
+  --lf-wash: #f8f4ec;
+  --lf-measure: 736px;
+  --lf-toc: 228px;
+  --lf-gap: 36px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  max-width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+html, body { max-width: 100%; }
+
+body.lf {
+  margin: 0;
+  background: var(--lf-paper);
+  color: var(--lf-text);
+  font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: 17.5px;
+  line-height: 1.9;
+  overflow-x: hidden;
+}
+
+.lf-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 80;
+  height: 3px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.lf-progress > span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--lf-gold);
+  transform-origin: left center;
+}
+
+header.lf-header {
+  background: var(--lf-ink);
+  color: #fff;
+  padding: 18px 0 16px;
+  text-align: left;
+  border-bottom: 4px solid var(--lf-gold);
+}
+
+header.lf-header .mast {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+header.lf-header .mark {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  display: block;
+}
+
+header.lf-header .kick {
+  margin: 0 0 2px;
+  letter-spacing: .14em;
+  font-size: .72rem;
+  font-weight: 700;
+  color: var(--lf-gold);
+}
+
+header.lf-header h1 {
+  margin: 0;
+  font-size: 1em;
+  line-height: 1.1;
+  font-weight: 500;
+  font-family: system-ui, "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+header.lf-header h1 a { color: #fff; text-decoration: none; }
+
+header.lf-header h1 .en {
+  display: block;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -.03em;
+}
+
+header.lf-header h1 .zh {
+  display: block;
+  margin-top: 2px;
+  font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: .92rem;
+  font-weight: 600;
+  letter-spacing: .16em;
+  color: #cfd6e4;
+}
+
+header.lf-header .sub {
+  max-width: 780px;
+  margin: 8px auto 0;
+  padding: 0 20px;
+  color: #cfd6e4;
+}
+
+header.lf-header a.back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 4px 0;
+  color: var(--lf-gold);
+  text-decoration: none;
+}
+
+header.lf-header a.back:hover { text-decoration: underline; }
+
+  .lf-shell {
+    width: min(1120px, 100%);
+    margin: 0 auto;
+    padding: 28px 18px 88px;
+  }
+
+.lf-article {
+  max-width: var(--lf-measure);
+  margin: 0 auto;
+  background: var(--lf-card);
+  border-radius: 10px;
+  padding: 32px 36px 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+  overflow-wrap: anywhere;
+}
+
+.lf-kicker {
+  margin: 0;
+  color: var(--lf-gold);
+  font-weight: 700;
+  letter-spacing: .18em;
+  font-size: .78em;
+}
+
+.lf-article h1 {
+  margin: .35em 0 .45em;
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-size: 1.72em;
+  line-height: 1.42;
+  color: var(--lf-ink);
+  font-weight: 700;
+}
+
+.lf-dek {
+  margin: 0 0 1em;
+  font-style: italic;
+  color: #666;
+  border-left: 3px solid var(--lf-gold);
+  padding-left: 12px;
+  font-size: .95em;
+  line-height: 1.75;
+}
+
+.lf-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+  margin: 0 0 1.1em;
+  padding: 10px 0 12px;
+  border-top: 1px solid var(--lf-line);
+  border-bottom: 1px solid var(--lf-line);
+  color: var(--lf-muted);
+  font-size: .86em;
+  line-height: 1.5;
+}
+
+.lf-meta span,
+.lf-meta time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lf-meta .lf-cat {
+  background: #e4e8f0;
+  color: var(--lf-ink);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-weight: 700;
+}
+
+.shareline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 12px;
+  max-width: 100%;
+}
+
+.sharebtn {
+  font: inherit;
+  font-size: .85em;
+  border: 1px solid var(--lf-ink);
+  background: #fff;
+  color: var(--lf-ink);
+  border-radius: 999px;
+  padding: 6px 12px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.sharebtn:focus-visible {
+  outline: 2px solid var(--lf-gold);
+  outline-offset: 2px;
+}
+
+.shareline a { color: var(--lf-link); }
+
+.permalink {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  font-size: .88em;
+  color: #555;
+  margin: 0 0 1.2em;
+}
+
+.lf-toc-mobile {
+  display: none;
+  margin: 0 0 1.3em;
+  border: 1px solid var(--lf-line);
+  border-radius: 8px;
+  background: var(--lf-wash);
+}
+
+.lf-toc-mobile > summary {
+  cursor: pointer;
+  list-style: none;
+  min-height: 44px;
+  padding: 10px 14px;
+  font-weight: 700;
+  color: var(--lf-ink);
+}
+
+.lf-toc-mobile > summary::-webkit-details-marker { display: none; }
+
+.lf-toc-mobile > summary::after {
+  content: "展開";
+  float: right;
+  color: var(--lf-gold-deep);
+  font-weight: 600;
+  font-size: .86em;
+}
+
+.lf-toc-mobile[open] > summary::after { content: "收合"; }
+
+.lf-toc-mobile ol,
+.lf-toc-desk ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lf-toc-mobile ol { padding: 0 10px 10px; }
+
+.lf-toc a {
+  display: block;
+  padding: 7px 8px;
+  color: var(--lf-ink);
+  text-decoration: none;
+  line-height: 1.45;
+  border-radius: 6px;
+  font-size: .9em;
+}
+
+.lf-toc a:hover { color: var(--lf-gold-deep); }
+
+.lf-toc a.is-active {
+  background: #fff;
+  color: var(--lf-ink);
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 var(--lf-gold);
+}
+
+.lf-toc-desk {
+  display: none;
+}
+
+.lf-figures {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 1.5em;
+}
+
+.lf-figure {
+  min-width: 0;
+  background: var(--lf-wash);
+  border-top: 3px solid var(--lf-gold);
+  border-radius: 0 0 8px 8px;
+  padding: 12px 10px 11px;
+}
+
+.lf-figure b {
+  display: block;
+  color: var(--lf-ink);
+  font-size: 1.12em;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+}
+
+.lf-figure span {
+  display: block;
+  margin-top: 4px;
+  color: var(--lf-muted);
+  font-size: .78em;
+  line-height: 1.45;
+}
+
+.lf-article p {
+  margin: 0 0 1.32em;
+}
+
+.lf-article h2 {
+  margin: 2.15em 0 .7em;
+  padding-top: .85em;
+  border-top: 1px solid var(--lf-line);
+  font-family: "Noto Serif TC", "PMingLiU", serif;
+  font-size: 1.32em;
+  line-height: 1.45;
+  color: var(--lf-ink);
+  scroll-margin-top: 18px;
+}
+
+.lf-article h2 .lf-secno {
+  display: block;
+  margin-bottom: .2em;
+  color: var(--lf-gold);
+  font-family: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-size: .62em;
+  font-weight: 700;
+  letter-spacing: .18em;
+}
+
+.lf-emph {
+  font-weight: 700;
+  color: var(--lf-ink);
+}
+
+.lf-timeline {
+  list-style: none;
+  margin: 0 0 1.6em;
+  padding: 16px 8px 8px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  background: var(--lf-wash);
+  border-radius: 8px;
+}
+
+.lf-timeline li {
+  position: relative;
+  min-width: 0;
+  padding: 18px 8px 8px;
+  text-align: center;
+}
+
+.lf-timeline li::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  border-radius: 50%;
+  background: var(--lf-gold);
+  box-shadow: 0 0 0 3px #fff;
+  z-index: 1;
+}
+
+.lf-timeline li::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #ead9b4;
+}
+
+.lf-timeline li:first-child::after { left: 50%; }
+.lf-timeline li:last-child::after { right: 50%; }
+
+.lf-timeline time {
+  display: block;
+  color: var(--lf-gold-deep);
+  font-weight: 700;
+  font-size: .78em;
+  letter-spacing: .04em;
+}
+
+.lf-timeline span {
+  display: block;
+  margin-top: 4px;
+  color: var(--lf-ink);
+  font-size: .8em;
+  line-height: 1.45;
+  word-break: keep-all;
+}
+
+.lf-clusters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 1.4em;
+}
+
+.lf-cluster {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--lf-line);
+  border-radius: 8px;
+  padding: 14px 14px 6px;
+}
+
+.lf-cluster-no {
+  margin: 0 0 .25em;
+  color: var(--lf-gold);
+  font-weight: 700;
+  letter-spacing: .16em;
+  font-size: .78em;
+}
+
+.lf-cluster h3 {
+  margin: 0 0 .45em;
+  color: var(--lf-ink);
+  font-size: 1.02em;
+  line-height: 1.4;
+  border: 0;
+  padding: 0;
+}
+
+.lf-cluster p { margin: 0 0 1em; font-size: .96em; }
+
+.lf-cluster .lf-links {
+  margin: 0 0 1em;
+  color: var(--lf-muted);
+  font-size: .82em;
+}
+
+.lf-callout {
+  margin: 0 0 1.4em;
+  padding: 14px 16px 4px;
+  border-radius: 8px;
+  background: #f4f7fb;
+  border-left: 4px solid var(--lf-ink);
+}
+
+.lf-callout-tech {
+  background: #f4f7fb;
+  border-left-color: var(--lf-ink);
+}
+
+.lf-callout-verify {
+  background: #fff7e6;
+  border-left-color: var(--lf-gold);
+}
+
+.lf-callout .lf-callout-k {
+  margin: 0 0 .4em;
+  color: var(--lf-ink);
+  font-size: .78em;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.lf-callout p:last-child { margin-bottom: 1em; }
+
+.lf-sources {
+  margin-top: .4em;
+}
+
+.lf-sources > summary {
+  cursor: pointer;
+  color: var(--lf-ink);
+  font-weight: 700;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.lf-sources ol {
+  margin: .4em 0 0;
+  padding: 0 0 0 1.4em;
+}
+
+.lf-sources li {
+  margin: 0 0 .55em;
+  padding-left: .2em;
+  line-height: 1.55;
+  font-size: .9em;
+}
+
+.lf-sources a {
+  color: var(--lf-link);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.lf-sources .lf-url {
+  display: block;
+  margin-top: 2px;
+  color: #777;
+  font-size: .82em;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.top {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 0;
+  font-size: .85em;
+  color: var(--lf-link);
+  text-decoration: none;
+}
+
+.lf-top {
+  position: fixed;
+  right: calc(14px + env(safe-area-inset-right));
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 22px;
+  background: rgba(20, 33, 61, .78);
+  color: #fff;
+  font: inherit;
+  font-size: .85em;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .25s, visibility .25s;
+}
+
+.lf-top.is-show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lf-top:focus-visible {
+  outline: 2px solid var(--lf-gold);
+  outline-offset: 2px;
+}
+
+footer.lf-footer {
+  text-align: center;
+  color: #888;
+  font-size: .85em;
+  padding: 8px 16px 28px;
+}
+
+footer.lf-footer .footbrand {
+  margin: 0 0 4px;
+  color: var(--lf-ink);
+  font-weight: 700;
+  letter-spacing: .03em;
+}
+
+footer.lf-footer p {
+  margin: .25em auto;
+  max-width: 40em;
+}
+
+@media (min-width: 1024px) {
+  .lf-shell {
+    display: grid;
+    grid-template-columns: minmax(0, var(--lf-measure)) var(--lf-toc);
+    gap: var(--lf-gap);
+    justify-content: center;
+    align-items: start;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .lf-article {
+    margin: 0;
+    max-width: none;
+  }
+
+  .lf-toc-desk {
+    display: block;
+    position: sticky;
+    top: 20px;
+    padding: 14px 12px 12px;
+    background: rgba(255, 255, 255, .92);
+    border: 1px solid var(--lf-line);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .04);
+  }
+
+  .lf-toc-desk .lf-toc-label {
+    margin: 0 8px 8px;
+    color: var(--lf-gold-deep);
+    font-size: .75em;
+    font-weight: 700;
+    letter-spacing: .14em;
+  }
+
+  .lf-toc-mobile { display: none !important; }
+}
+
+@media (max-width: 1023px) {
+  body.lf { font-size: 16.5px; line-height: 1.88; }
+
+  .lf-top {
+    width: 44px;
+    min-width: 44px;
+    padding: 0;
+    border-radius: 22px;
+    font-size: 1.15em;
+  }
+
+  .lf-top .lf-top-label { display: none; }
+
+  body.lf-fab-on .lf-article { padding-right: 54px; }
+
+  .lf-article {
+    padding: 22px 18px 28px;
+  }
+
+  .lf-article h1 { font-size: 1.42em; }
+
+  .lf-toc-mobile { display: block; }
+
+  .lf-toc-desk { display: none; }
+
+  .lf-figures {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lf-timeline {
+    grid-template-columns: 1fr;
+    padding: 8px 12px 8px 8px;
+  }
+
+  .lf-timeline li {
+    display: grid;
+    grid-template-columns: 72px minmax(0, 1fr);
+    gap: 10px;
+    text-align: left;
+    padding: 10px 8px 10px 22px;
+  }
+
+  .lf-timeline li::before {
+    top: 16px;
+    left: 8px;
+    margin-left: 0;
+  }
+
+  .lf-timeline li::after {
+    top: 0;
+    bottom: 0;
+    left: 12px;
+    right: auto;
+    width: 2px;
+    height: auto;
+  }
+
+  .lf-timeline li:first-child::after { top: 16px; left: 12px; }
+  .lf-timeline li:last-child::after { bottom: auto; height: 16px; right: auto; }
+
+  .lf-timeline time,
+  .lf-timeline span { margin: 0; }
+
+  .lf-clusters { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  header.lf-header .mast,
+  header.lf-header .sub {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  header.lf-header h1 .en { font-size: 1.28rem; }
+  header.lf-header h1 .zh { letter-spacing: .1em; }
+
+  .lf-shell { padding: 18px 14px 96px; }
+
+  .lf-article { padding: 20px 16px 26px; }
+
+  .lf-article h2 { font-size: 1.22em; }
+}
+
+@media print {
+  .lf-progress,
+  .lf-toc-desk,
+  .lf-toc-mobile,
+  .lf-top,
+  .shareline { display: none !important; }
+
+  .lf-article { box-shadow: none; padding: 0; }
+  .lf-sources { display: block; }
+  .lf-sources ol { display: block; }
+}
