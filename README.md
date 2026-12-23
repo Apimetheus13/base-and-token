@@ -2,9 +2,9 @@
 
 個人的生技 × AI 產業觀察。鹼基是實驗數據，詞元是建在上面的模型。本站記產業怎麼把兩者接起來，語氣停在看得到的文件與數字上。
 
-版面有兩個主分頁，共用頁首的 Base & Token 品牌。「早報（Base）」是 `index.html`，每日生技早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。「AI 專區（Token）」是 `token.html`，跟這份生技早報分開，資料在 `data/token.js`。2026-12-18 專區開張時還沒有已發布的文章。
+版面有兩個主分頁，共用頁首的 Base & Token 品牌。導覽列寫 **Base** 與 **Token**。`index.html` 是 Base，每日生技早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。`token.html` 是 Token，定位為 AI 與運算生物學，跟這份生技早報分開，資料在 `data/token.js`。2026-12-18 開張時還沒有已發布的文章。
 
-12/23 早報（臺北時間）取材自 GenomeWeb 12 月 21 日與 22 日的電子報，並補上 Sequencing 12 月 18 日截圖裡先前已寫過的兩則。去重後 21 則，新增專欄 220–230 共 11 篇。Galleri 的 Medicare 法條補進第 118 篇，NCCN 對 DLBCL 的 ctDNA-MRD 轉述補進第 204 篇，都標【12/23 更新】。Anthropic、三則年終回顧、Haystack、Seer、Pixelgen 與 Pillar 自動化，公開來源沒有改寫舊結論的新數字，目錄連回第 211、203、214、213、198、28、178、210 篇。與 AI 實質相關的條目同步到 AI 專區 T01–T08。GenomeWeb 付費全文未讀。
+12/23 早報（臺北時間）取材自 GenomeWeb 12 月 21 日與 22 日的電子報，並補上 Sequencing 12 月 18 日截圖裡先前已寫過的兩則。去重後 21 則，新增專欄 220–230 共 11 篇。Galleri 的 Medicare 法條補進第 118 篇，NCCN 對 DLBCL 的 ctDNA-MRD 轉述補進第 204 篇，都標【12/23 更新】。Anthropic、三則年終回顧、Haystack、Seer、Pixelgen 與 Pillar 自動化，公開來源沒有改寫舊結論的新數字，目錄連回第 211、203、214、213、198、28、178、210 篇。與 AI 實質相關的條目同步到 Token T01–T08。第 227 篇另有獨立深度專欄頁 `columns/227-nirba-rna-biology.html`。GenomeWeb 付費全文未讀。
 
 12/20 早報（臺北時間）取材自 12 月 18 日的 GenomeWeb Europe 頭條。三張截圖去重後 14 則，新增專欄 212–219 共 8 篇。1+ Million Genomes 的兩個新計畫名稱補進第 185 篇並標【12/20 更新】：執委會策略頁寫 USE-1plusMG 與 STORE-1plusMG，2,500 萬與 2,250 萬歐元沒有合成，補助協議仍待簽署。定序年終回顧、LIBRA、聯邦病理、Diatech 與變異效應預測器沿用第 203、209、206、195、190 篇。12 月 16 日到 20 日重查 Illumina 公開稿、UMIN000062786、ClinicalTrials.gov、ASH 摘要、Diatech 新聞稿與 Nature Genetics 頁，沒有新的終點、國家名單或論文更新。GenomeWeb 付費全文未讀。
 
@@ -72,9 +72,9 @@
 
 標籤詞彙：定序平台、液態切片、伴隨診斷、族群基因體、併購募資、法規、AMP2026、ASHG2026、財報、感染症、腫瘤檢測、罕病診斷、基因編輯、蛋白體、人事、AI、藥物基因體、產前。
 
-### AI 專區（Token）
+### Token
 
-`token.html` 與早報並列，不把整份 GenomeWeb 生技早報搬過來，也不沿用早報專欄的 `c` 編號。頁首兩個主分頁是「早報（Base）」與「AI 專區（Token）」，活動專欄頁的頁首也有同一列。2026-12-23 起 `data/token.js` 收錄與 AI 實質相關的早報 T01–T08，並連回 Base 對應專欄。不要為了填版面寫尚未發布的稿。
+`token.html` 與 Base 早報並列，不把整份 GenomeWeb 生技早報搬過來，也不沿用早報專欄的 `c` 編號。頁首兩個主分頁是 **Base** 與 **Token**，活動專欄頁的頁首也有同一列。2026-12-23 起 `data/token.js` 收錄與 AI 實質相關的早報 T01–T08，並連回 Base 對應專欄。不要為了填版面寫尚未發布的稿。
 
 兩種 `type`：
 
@@ -89,8 +89,8 @@
 
 檔案裡有一段註解掉的範例。要發布時照那個形狀寫進 `items`，不要只拿掉註解就把範例標題當成新聞。
 
-早報內容、主分頁與 AI 專區都更新於 2026-12-23。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+早報內容、主分頁與 Token 都更新於 2026-12-23。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
 
-線上閱讀：<https://apimetheus13.github.io/base-and-token/> · AI 專區：<https://apimetheus13.github.io/base-and-token/token.html>
+線上閱讀：<https://apimetheus13.github.io/base-and-token/> · Token：<https://apimetheus13.github.io/base-and-token/token.html> · NIRBA 深度專欄：<https://apimetheus13.github.io/base-and-token/columns/227-nirba-rna-biology.html>
 
 本站是靜態網頁，由 GitHub Pages 從儲存庫根目錄的 `index.html` 發布。

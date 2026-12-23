@@ -1,4 +1,4 @@
-/* 早報（Base）與 AI 專區（Token）的頂部雙主分頁。
+/* Base 與 Token 的頂部雙主分頁。
    兩頁與活動專欄頁共用。data-zone="base" 或 "token"。
    路徑依這個檔自己的 src 算出，專欄頁用 ../site-nav.js 也能指回站根。 */
 (function () {
@@ -32,8 +32,8 @@
   nav.setAttribute("aria-label", "主分頁");
 
   var tabs = [
-    { zone: "base", href: root + "index.html", label: "早報（Base）" },
-    { zone: "token", href: root + "token.html", label: "AI 專區（Token）" }
+    { zone: "base", href: root + "index.html", label: "Base" },
+    { zone: "token", href: root + "token.html", label: "Token" }
   ];
   tabs.forEach(function (tab) {
     var a = document.createElement("a");
