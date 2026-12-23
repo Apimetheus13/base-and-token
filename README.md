@@ -4,6 +4,8 @@
 
 版面有兩個主分頁，共用頁首的 Base & Token 品牌。「早報（Base）」是 `index.html`，每日生技早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。「AI 專區（Token）」是 `token.html`，跟這份生技早報分開，資料在 `data/token.js`。2026-12-18 專區開張時還沒有已發布的文章。
 
+12/23 早報（臺北時間）取材自 GenomeWeb 12 月 21 日與 22 日的電子報，並補上 Sequencing 12 月 18 日截圖裡先前已寫過的兩則。去重後 21 則，新增專欄 220–230 共 11 篇。Galleri 的 Medicare 法條補進第 118 篇，NCCN 對 DLBCL 的 ctDNA-MRD 轉述補進第 204 篇，都標【12/23 更新】。Anthropic、三則年終回顧、Haystack、Seer、Pixelgen 與 Pillar 自動化，公開來源沒有改寫舊結論的新數字，目錄連回第 211、203、214、213、198、28、178、210 篇。與 AI 實質相關的條目同步到 AI 專區 T01–T08。GenomeWeb 付費全文未讀。
+
 12/20 早報（臺北時間）取材自 12 月 18 日的 GenomeWeb Europe 頭條。三張截圖去重後 14 則，新增專欄 212–219 共 8 篇。1+ Million Genomes 的兩個新計畫名稱補進第 185 篇並標【12/20 更新】：執委會策略頁寫 USE-1plusMG 與 STORE-1plusMG，2,500 萬與 2,250 萬歐元沒有合成，補助協議仍待簽署。定序年終回顧、LIBRA、聯邦病理、Diatech 與變異效應預測器沿用第 203、209、206、195、190 篇。12 月 16 日到 20 日重查 Illumina 公開稿、UMIN000062786、ClinicalTrials.gov、ASH 摘要、Diatech 新聞稿與 Nature Genetics 頁，沒有新的終點、國家名單或論文更新。GenomeWeb 付費全文未讀。
 
 12/18 早報（臺北時間）取材自 12 月 17 日的 GenomeWeb Research & Tools 四則頭條，另收同日 Endpoints News 的 Claude Conjectures。五則都沒有可改的舊專欄，新增 207–211。Myriad 第 64 篇是產前業務出售與第三季財報，與結腸癌第三期 LIBRA 不同，另開第 209 篇並在文內交叉引用。日本 UMIN000062786 的目標人數是 1,053、狀態仍為開始前，與公司稿的全球超過 1,700 人分別保留。Novogene 的 1260H 除名見第 207 篇，公報保留再列入的可能。GenomeWeb 付費全文未讀。Endpoints 內文未讀。
@@ -72,7 +74,7 @@
 
 ### AI 專區（Token）
 
-`token.html` 與早報並列，不混入 GenomeWeb 生技早報，也不沿用早報專欄的 `c` 編號。頁首兩個主分頁是「早報（Base）」與「AI 專區（Token）」，活動專欄頁的頁首也有同一列。目前 `data/token.js` 的 `items` 是空陣列。不要為了填版面寫尚未發布的稿。
+`token.html` 與早報並列，不把整份 GenomeWeb 生技早報搬過來，也不沿用早報專欄的 `c` 編號。頁首兩個主分頁是「早報（Base）」與「AI 專區（Token）」，活動專欄頁的頁首也有同一列。2026-12-23 起 `data/token.js` 收錄與 AI 實質相關的早報 T01–T08，並連回 Base 對應專欄。不要為了填版面寫尚未發布的稿。
 
 兩種 `type`：
 
@@ -87,7 +89,7 @@
 
 檔案裡有一段註解掉的範例。要發布時照那個形狀寫進 `items`，不要只拿掉註解就把範例標題當成新聞。
 
-早報內容、主分頁與 AI 專區的空版面都更新於 2026-12-20。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
+早報內容、主分頁與 AI 專區都更新於 2026-12-23。這個日期是儲存庫內容的日期；線上頁面要等變更合併進 `main`、由 GitHub Pages 重新發布後才會更換。
 
 線上閱讀：<https://apimetheus13.github.io/base-and-token/> · AI 專區：<https://apimetheus13.github.io/base-and-token/token.html>
 
