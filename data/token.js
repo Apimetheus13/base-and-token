@@ -35,6 +35,21 @@ window.TOKEN_DATA = {
   ],
   "items": [
     {
+      "id": "T09",
+      "type": "briefing",
+      "date": "2026-12-24",
+      "title": "SpliceAI2 從 DNA 預測剪接與轉錄本，17% 仍是公司比較",
+      "summary": "Illumina 2026 年 10 月 8 日發布 SpliceAI2。GenomeWeb 12 月 23 日再列出。公司說在 Genomics England 罕病資料裡比其他剪接模型多找到 17% 疾病相關變異。預印本尚未同儕審查。早報第 231 篇。",
+      "tags": ["BioAI", "基礎模型", "研究論文"],
+      "source": "Illumina 新聞稿與 bioRxiv 預印本，2026-10",
+      "paragraphs": [
+        "SpliceAI2 預測剪接位點、剪接接合與完整轉錄本，輸入是 DNA 序列。舊版 SpliceAI 主要回答某個位置會不會被當成剪接位點。",
+        "新聞稿寫 Genomics England 分析多找到 17% 疾病相關剪接變異，GTEx 上剪接位點使用量定量比次佳模型好 34%。兩個百分比來自不同資料集。對照模型新聞稿沒有逐一點名。",
+        "預印本寫訓練資料 314,745 份 RNA-seq，罕病隊列裡預測會改變剪接的變異解釋 15% 超額遺傳負荷，約一半在深層內含子。程式在 GitHub，權重在 Hugging Face，商業用途要另洽授權。",
+        "早報原文：https://apimetheus13.github.io/base-and-token/#c231"
+      ]
+    },
+    {
       "id": "T01",
       "type": "briefing",
       "date": "2026-12-23",
