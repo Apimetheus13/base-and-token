@@ -4,7 +4,7 @@
 
 版面有兩個主分頁，共用頁首的 Base & Token 品牌。導覽列寫 **Base** 與 **Token**。`index.html` 是 Base，每日生技早報。最新一批在頁面最上方，以標題連結列出；其後是更早的日期，再來是 GenomeWeb Daily News 與 ASHG 2026 兩個區塊，兩者分開。GenomeWeb 是早報的主要消息來源之一，不是站名。Daily News 含「感染症與照護點檢測」小節。`token.html` 是 Token，定位為 AI 與運算生物學，跟這份生技早報分開，資料在 `data/token.js`。2026-12-18 開張時還沒有已發布的文章。
 
-12/24 早報（臺北時間）取材自 GenomeWeb Daily News 12 月 23 日。12 則正式頭條，略過 3 則廠商白皮書。新增專欄 231–239 共 9 篇。10x 與 Roche 再告 Parse 的 Docket 補進第 230 篇：Parse 12 月 22 日送達，答辯期限 2027 年 1 月 12 日。SABCS 減量治療補進第 221 篇：JCO 12 月 22 日社論沒有改寫試驗數字，也沒有查到指引改寫。空間年終回顧補進第 214 篇：11 月 5 日法說會把 2026 年 Atera 出貨展望改成約 50 台，12 月 20 日之後沒有完成數。PAMA 延後一年寫成第 238 篇，第 93 篇加註連過去；12 月 24 日 Congress.gov 仍寫已送交總統。SpliceAI2 同步到 Token T09。GenomeWeb 付費全文未讀。
+12/24 早報（臺北時間）取材自 GenomeWeb Daily News 12 月 23 日。12 則正式頭條，略過 3 則廠商白皮書。新增專欄 231–239 共 9 篇。第 232 篇其後補寫全基因體定序：N450、MF-NCR 與約 15.9 kb 全基因體的解析度、公衛實驗室流程、VPD 參考中心量能，以及全基因體在重新取得消除資格上的角色。原有病例數、策略與標題沒有改。10x 與 Roche 再告 Parse 的 Docket 補進第 230 篇：Parse 12 月 22 日送達，答辯期限 2027 年 1 月 12 日。SABCS 減量治療補進第 221 篇：JCO 12 月 22 日社論沒有改寫試驗數字，也沒有查到指引改寫。空間年終回顧補進第 214 篇：11 月 5 日法說會把 2026 年 Atera 出貨展望改成約 50 台，12 月 20 日之後沒有完成數。PAMA 延後一年寫成第 238 篇，第 93 篇加註連過去；12 月 24 日 Congress.gov 仍寫已送交總統。SpliceAI2 同步到 Token T09。GenomeWeb 付費全文未讀。
 
 12/23 早報（臺北時間）取材自 GenomeWeb 12 月 21 日與 22 日的電子報，並補上 Sequencing 12 月 18 日截圖裡先前已寫過的兩則。去重後 21 則，新增專欄 220–230 共 11 篇。Galleri 的 Medicare 法條補進第 118 篇，NCCN 對 DLBCL 的 ctDNA-MRD 轉述補進第 204 篇，都標【12/23 更新】。Anthropic、三則年終回顧、Haystack、Seer、Pixelgen 與 Pillar 自動化，公開來源沒有改寫舊結論的新數字，目錄連回第 211、203、214、213、198、28、178、210 篇。與 AI 實質相關的條目同步到 Token T01–T08。第 227 篇另有獨立深度專欄頁 `columns/227-nirba-rna-biology.html`。GenomeWeb 付費全文未讀。
 
